@@ -1,0 +1,11 @@
+.env
+sample_data/
+*.pyc
+__pycache__/
+venv/
+*.xlsx
+*.csv
+*.txt
+.vscode/
+*.docx
+*.doc
